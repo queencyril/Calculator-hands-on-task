@@ -19,7 +19,7 @@ body {
 
 .screen {
   background: #000;
-  color: white;
+  color: #F7AEF8;
   text-align: right;
   padding: 15px;
   height: 80px;
@@ -30,7 +30,7 @@ body {
 }
 
 .previous {
-  color: orange;
+  color: purple;
   font-size: 1rem;
   min-height: 20px;
 }
@@ -61,21 +61,21 @@ body {
 }
 
 .ac {
-  background: #b23b3b;
+  background: #B388EB;
   grid-column: span 2;
 }
 
 .ac:hover {
-  background: #d64545;
+  background: #FDC5F5;
 }
 
 .equal {
-  background: #05385c;
+  background: #8093F1;
   grid-row: span 2;
 }
 
 .equal:hover {
-  background: #085c8a;
+  background: #72DDF7;
 }
 
 .zero {
